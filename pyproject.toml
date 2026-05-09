@@ -1,0 +1,14 @@
+[project]
+name = "mlops-baby-steps"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.10.9",
+    "onnx>=1.21.0",
+    "onnxscript>=0.7.0",
+    "openvino>=2026.1.0",
+    "torch>=2.11.0",
+    "torchvision>=0.26.0",
+]
